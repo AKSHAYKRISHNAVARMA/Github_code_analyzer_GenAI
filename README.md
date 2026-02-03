@@ -1,6 +1,6 @@
 Follow the below steps to run the project
 
-###Steps
+### Steps
 
 Clone the repository
 
@@ -8,19 +8,23 @@ Clone the repository
 Project repo: 
 ```
 
-###Step 1: Create an environment
+### Step 1: Create an environment
 
 ```bash
 conda create -n codeanalyzer python=3.10 -y
 ```
-###Step 2: Activate the environment
+### Step 2: Activate the environment
 
 ```bash
 conda activate codeanalyzer
 ```
 
-###Step 2: install the required libraries
+### Step 3: install the required libraries
 
 ```bash
 pip install -r requirements.txt
+```
+### Step 4: run the application
+```bash
+python app.py
 ```
